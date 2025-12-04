@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>ePool - Дэлхийн биллиардын шинэ мэдээ</title>
+
+<style>
+body { margin:0; font-family: Arial, sans-serif; background-color:#1B2327; color:#ECEFF1; }
+a { color:#ECEFF1; text-decoration:none; cursor:pointer; }
+a:hover { color:#81C784; }
+
+/* HEADER */
+header { background-color:#43A047; padding:18px 5%; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+header .logo-title { display:flex; align-items:center; }
+header img { width:70px; height:70px; margin-right:10px; }
+header .title { font-size:2rem; font-weight:bold; color:#FFFFFF; }
+header .subtitle { font-size:0.9rem; color:#B0BEC5; }
+header .contact { text-align:right; font-size:0.9rem; }
+
+/* ===== NAVIGATION (2 давхар) ===== */
+nav { background-color:#2e4e44; }
+.nav-row {
+    display:flex;
+    justify-content:space-around;
+    padding:12px 0;
+    flex-wrap:wrap;
+}
+nav a {
+    padding:6px 10px;
+    border-radius:4px;
+    transition:0.2s;
+}
+nav a:hover {
+    background:#66BB6A;
+    color:#1B2327;
+}
+
+/* MAIN */
+main { padding:20px 5%; max-width:900px; margin:auto; }
+main h2 { color:#66BB6A; margin-bottom:20px; }
+
+.news-item { background:#2E3A40; border-radius:12px; padding:20px; margin:20px 0; box-shadow:0 2px 4px rgba(0,0,0,0.3); }
+.news-item h3 { color:#66BB6A; margin-top:0; font-size:1.8rem; }
+.news-item img { width:80%; border-radius:10px; margin-top:15px; border:2px solid #66BB6A; display:block; margin-left:auto; margin-right:auto; }
+.news-item p { margin:12px 0; color:#ECEFF1; line-height:1.7; font-size:1rem; }
+.news-item ul { margin-left:20px; }
+
+/* FOOTER */
+footer { background-color:#43A047; padding:15px 5%; text-align:center; font-size:0.9rem; }
+footer a { margin:0 5px; color:#ECEFF1; }
+footer a:hover { text-decoration:underline; }
+</style>
+
+</head>
+<body>
+
+<header>
+  <div class="logo-title">
+    <a href="index.html"><img src="imageslogo.jpg" alt="ePool Logo"></a>
+    <div>
+      <div class="title">ePool - Онлайн Биллиард Клуб</div>
+      <div class="subtitle">Тав тух, чанар, ухаалаг үйлчилгээ (09:00 - 02:00)</div>
+    </div>
+  </div>
+  <div class="contact">
+    Утас: <b>+976 9999-8888</b><br>
+    Имэйл: <a href="mailto:info@epool.mn">info@epool.mn</a>
+  </div>
+</header>
+
+<!-- ==== 2 ДАВХАР NAVIGATION ==== -->
+<nav>
+  <div class="nav-row">
+    <a href="index.html">НҮҮР</a>
+    <a href="about.html">ТУХАЙ</a>
+    <a href="booking.html">ЗАХИАЛГА</a>
+    <a href="news.html" class="active">МЭДЭЭ</a>
+    <a href="service.html">ҮЙЛЧИЛГЭЭ</a>
+    <a href="contact.html">ХОЛБОО БАРИХ</a>
+  </div>
+
+ 
+</nav>
+
+<hr>
+
+<main>
+  <div class="news-item">
+    <h3>Дэлхийн биллиардын шинэ мэдээ</h3>
+    <p>2025 оны 10-р сарын 10-нд Английн Sheffield хотод болсон <b>World Snooker Championship</b>-т дэлхийн шилдэг тоглогчид оролцлоо. Аваргаар <b>Mark Selby (UK)</b> тодорч, дэд байрт <b>Ronnie O'Sullivan (UK)</b> шалгарсан байна.</p>
+
+    <p>Мөн 2025 оны 9-р сарын 30-нд БНХАУ-ын Beijing хотод болсон <b>China Open Pool Tournament</b>-т <b>Ч.Хүслэн</b> амжилттай оролцож, шилдэг 8-д шалгарсан байна.</p>
+
+    <img src="imagesmedee2.jpg" alt="Дэлхийн биллиард тэмцээн">
+  </div>
+  <center><a href="news.html" style="color: #66BB6A ;"><b>Буцах</b></a></center>
+</main>
+
+
+<hr>
+
+<footer>
+  <div>© 2025 ePool Онлайн Биллиард Клуб. Бүх эрх хуулиар хамгаалагдсан.</div>
+  <div>
+    <a href="https://facebook.com/epool" target="_blank">Facebook</a> |
+    <a href="https://instagram.com/epool" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+</body>
+</html>

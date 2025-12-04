@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>ePool - Онлайн Биллиард Клуб | Тэмцээн</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+    body {
+        margin:0;
+        font-family: Arial, sans-serif;
+        background-color: #1B2327;
+        color:#ECEFF1;
+    }
+    a { color:#ECEFF1; text-decoration:none; }
+    a:hover { color:#81C784; }
+
+    /* Header */
+    header {
+        background-color: #43A047;
+        padding:18px 5%;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+    header .logo-title { display:flex; align-items:center; }
+    header img { width:70px; height:70px; margin-right:10px; object-fit:cover; border-radius:6px; }
+    header .title { font-size:2rem; font-weight:bold; color:#FFFFFF; }
+    header .subtitle { font-size:0.9rem; color:#B0BEC5; }
+    header .contact { text-align:right; font-size:0.9rem; }
+
+nav {
+    background-color: #2e4e44;
+}
+
+/* Дээд давхар nav */
+nav .nav-row:first-child {
+    display: flex;
+    justify-content: space-around;
+    padding: 8px 0;
+}
+
+nav .nav-row:first-child a {
+    padding: 8px 14px;
+    border-radius: 4px;
+    color: #ECEFF1;
+    text-decoration: none;
+    font-weight: normal;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Hover */
+nav .nav-row:first-child a:hover {
+    background-color: #388E3C;
+    color: #FFFFFF;
+}
+
+/* Active */
+nav .nav-row:first-child a.active {
+    background-color: #43A047;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+/* Доод давхар nav (sub-menu) */
+nav .nav-row:last-child {
+    display: flex;
+    justify-content: space-around;
+    padding: 6px 0;
+    background-color: #263238;
+    border-top: 1px solid #66BB6A;  
+}
+
+nav .nav-row:last-child a {
+    padding: 6px 12px;
+    border-radius: 4px;
+    color: #81C784;
+    text-decoration: none;
+    border: 1px solid #81C784; 
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav .nav-row:last-child a:hover {
+    background-color: #43A047;
+    color: #FFFFFF;
+}
+
+nav .nav-row:last-child a.active {
+    background-color: #43A047;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+hr { border:none; height:1px; background-color:#B0BEC5; margin:30px 0; }
+
+/* Main */
+main { padding:20px 5%; }
+main h2 { color:#66BB6A; margin-bottom:20px; text-align:center; }
+
+/* Event card */
+.event-card {
+    background:#263238;
+    border-radius:12px;
+    padding:18px;
+    margin:16px auto;
+    max-width:900px;
+    text-align:left;
+    box-shadow:0 2px 4px rgba(0,0,0,0.3);
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+.event-card:nth-child(even) { background:#2e4e44; }
+.event-card:hover {
+    transform: translateY(-6px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.45);
+}
+.event-card h3 { color:#66BB6A; margin-top:0; font-size:1.15rem; }
+.event-card p { margin:6px 0; color:#ECEFF1; line-height:1.6; }
+
+/* Зурагны стиль (шинээр нэмсэн) */
+.event-card img {
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:12px;
+}
+
+/* Pagination */
+.pagination { text-align:center; margin-top:30px; }
+.pagination a {
+    display:inline-block;
+    padding:8px 14px;
+    margin:0 4px;
+    background:#2E7D32;
+    border-radius:6px;
+    color:#ECEFF1;
+    text-decoration:none;
+}
+.pagination a:hover { background:#66BB6A; color:#000; }
+.pagination a.active { background:#66BB6A; color:#000; font-weight:bold; }
+
+/* Footer */
+footer {
+    background-color:#43A047;
+    padding:15px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    font-size:0.8rem;
+}
+footer a { margin:0 5px; color:#FFFFFF; text-decoration:none; }
+footer a:hover { text-decoration:underline; }
+
+@media (max-width:800px) {
+    header { padding:16px 5%; }
+    .nav-row { gap:12px; padding:10px 6%; }
+    main { padding:16px 5%; }
+    .event-card { padding:14px; margin:12px 10px; }
+    header img { width:58px; height:58px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-title">
+    <a href="index.html"><img src="imageslogo.jpg" alt="ePool Logo"></a>
+    <div>
+      <div class="title">ePool - Онлайн Биллиард Клуб</div>
+      <div class="subtitle">Тав тух, чанар, ухаалаг үйлчилгээ (09:00 - 02:00)</div>
+    </div>
+  </div>
+  <div class="contact">
+    Утас: <b>+976 9999-8888</b><br>
+    Имэйл: <a href="mailto:info@epool.mn">info@epool.mn</a>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-row">
+    <a href="index.html">НҮҮР</a>
+    <a href="about.html">ТУХАЙ</a>
+    <a href="booking.html">ЗАХИАЛГА</a>
+    <a href="news.html" class="active"><b>МЭДЭЭ</b></a>
+    <a href="service.html">ҮЙЛЧИЛГЭЭ</a>
+    <a href="contact.html">ХОЛБОО БАРИХ</a>
+  </div>
+  <div class="nav-row">
+    <a href="upcoming.html" class="active"><b>Удахгүй болох үйл явдал</b></a>
+    <a href="tournaments.html">Тэмцээн</a>
+    <a href="results.html">Сүүлийн тэмцээний үр дүн</a>
+  </div>
+</nav>
+
+<hr>
+
+<main>
+  <h2>Тэмцээний мэдээлэл</h2>
+
+  <div id="events-container"></div>
+
+  <div class="pagination" id="pagination"></div>
+</main>
+
+<hr>
+
+<footer>
+  <div>
+    © 2025 ePool Онлайн Биллиард Клуб. Бүх эрх хуулиар хамгаалагдсан.<br>
+    Хаяг: СБД, 5-р хороо, Танай Хаус 101 тоот.
+  </div>
+  <div>
+    <a href="https://facebook.com/epool" target="_blank">Facebook</a> |
+    <a href="https://instagram.com/epool" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+<script>
+/* ===== EVENTS DATA – зурагтай шинэ хувилбар ===== */
+const eventsList = [
+  { title:"🏆 2025.11.10 — Намрын Аварга", time:"13:00 – 18:00", location:"ePool Клуб, үндсэн өрөө", desc:"Pool болон Snooker төрөлд өрсөлдөх боломжтой.", feature:"Шилдэг тоглогчид шагнал авна.", img:"zarlal1.jpg" },
+  { title:"🎱 2025.11.20 — VIP CUP", time:"15:00 – 20:00", location:"ePool Клуб, VIP өрөө", desc:"Урилгаар оролцох тэмцээн.", feature:"Цом, медаль, шагнал.", img:"zarlal2.jpg" },
+  { title:"🎉 2025.12.05 — Гишүүнчлэлийн Өдөр", time:"10:00 – 22:00", location:"ePool Клуб", desc:"Гишүүдэд зориулсан өдөрлөг.", feature:"Бэлэг, хөнгөлөлт, шагнал.", img:"zarlal3.jpg" },
+  { title:"🏅 2025.12.12 — Сонирхогчдын дундах тэмцээн", time:"12:00 – 18:00", location:"ePool Клуб", desc:"Сонирхогчдын тэмцээн.", feature:"Шилдэг тоглогчид шагнал авна.", img:"zarlal4.jpg" },
+  { title:"🥇 2025.12.20 — Мэргэжлийн тэмцээн", time:"14:00 – 20:00", location:"ePool Клуб, VIP өрөө", desc:"Туршлагатай тоглогчид өрсөлдөнө.", feature:"Цом, медаль, шагнал.", img:"zarlal5.jpg" },
+  { title:"🎯 2025.12.25 — Олон улсын тэмцээн", time:"10:00 – 22:00", location:"ePool Клуб", desc:"Олон улсын хэмжээний тэмцээн.", feature:"Шилдэг тоглогчид шагнал авна.", img:"izarlal6.jpg" },
+  { title:"🏆 2026.01.05 — Шинэ оны тэмцээн", time:"13:00 – 18:00", location:"ePool Клуб", desc:"Сонирхогчид болон мэргэжлийн тоглогчид оролцоно.", feature:"Медаль, шагнал, уралдаан.", img:"zarlal7.jpg" },
+  { title:"🎱 2026.01.12 — VIP CUP 2", time:"15:00 – 20:00", location:"ePool Клуб", desc:"Урилгаар оролцоно.", feature:"Цом, медаль, урамшуулал.", img:"zarlal8.jpg" },
+  { title:"🎉 2026.01.20 — Гишүүнчлэлийн өдөр 2", time:"10:00 – 22:00", location:"ePool Клуб", desc:"Гишүүдэд зориулсан өдөрлөг.", feature:"Бэлэг, шагнал, уралдаан.", img:"zarlal9.jpg" },
+  { title:"🏅 2026.01.25 — Зуны тэмцээн", time:"12:00 – 18:00", location:"ePool Клуб", desc:"Сонирхогчдын тэмцээн.", feature:"Шилдэг тоглогчид шагнал авна.", img:"zarlal10.jpg" },
+  { title:"🥇 2026.01.30 — Мэргэжлийн аварга", time:"14:00 – 20:00", location:"ePool Клуб", desc:"Туршлагатай тоглогчид өрсөлдөнө.", feature:"Цом, медаль, шагнал.", img:"zarlal11.jpg" },
+  { title:"🎯 2026.02.05 — Олон улсын аварга", time:"10:00 – 22:00", location:"ePool Клуб", desc:"Олон улсын хэмжээний тэмцээн.", feature:"Шилдэг тоглогчид шагнал авна.", img:"zarlal12.jpg" }
+];
+
+const eventsPerPage = 4;
+let currentPage = 1;
+
+function displayEvents() {
+  const container = document.getElementById("events-container");
+  container.innerHTML = "";
+  const start = (currentPage - 1) * eventsPerPage;
+  const end = start + eventsPerPage;
+  const pageEvents = eventsList.slice(start, end);
+
+  pageEvents.forEach(ev => {
+    const div = document.createElement("div");
+    div.className = "event-card";
+    div.innerHTML = `
+      <img src="${ev.img}" alt="${ev.title}">
+      <h3>${ev.title}</h3>
+      <p><strong>Цаг:</strong> ${ev.time}</p>
+      <p><strong>Байршил:</strong> ${ev.location}</p>
+      <p><strong>Тайлбар:</strong> ${ev.desc}</p>
+      <p><strong>Онцлог:</strong> ${ev.feature}</p>
+    `;
+    container.appendChild(div);
+  });
+}
+
+function setupPagination() {
+  const pagination = document.getElementById("pagination");
+  pagination.innerHTML = "";
+  const pageCount = Math.ceil(eventsList.length / eventsPerPage);
+
+  for (let i = 1; i <= pageCount; i++) {
+    const a = document.createElement("a");
+    a.href = "#";
+    a.textContent = i;
+    if (i === currentPage) a.classList.add("active");
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      currentPage = i;
+      displayEvents();
+      setupPagination();
+      window.scrollTo({ top: document.querySelector('main').offsetTop - 20, behavior: 'smooth' });
+    });
+    pagination.appendChild(a);
+  }
+}
+
+displayEvents();
+setupPagination();
+</script>
+
+</body>
+</html>

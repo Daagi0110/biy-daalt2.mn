@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>ePool - Онлайн Биллиард Клуб | Энгийн өрөө</title>
+<style>
+  body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color: #1B2327;
+    color:#ECEFF1;
+  }
+  a { color:#ECEFF1; text-decoration:none; }
+  a:hover { color:#81C784; }
+
+  /* Header */
+  header {
+    background-color:#43A047;
+    padding:18px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+  header .logo-title { display:flex; align-items:center; }
+  header img { width:70px; height:70px; margin-right:10px; }
+  header .title { font-size:2rem; font-weight:bold; color:#FFFFFF; }
+  header .subtitle { font-size:0.9rem; color:#B0BEC5; }
+  header .contact { text-align:right; font-size:0.9rem; }
+
+  /* Navigation 2 давхар */
+  nav { background-color:#2e4e44; }
+  .nav-row:first-child, .nav-row:last-child {
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    padding:8px 0;
+  }
+  .nav-row:first-child a {
+    padding:8px 14px;
+    border-radius:4px;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  .nav-row:first-child a:hover { background-color:#388E3C; color:#FFFFFF; }
+  .nav-row:first-child a.active { background-color:#43A047; color:#FFFFFF; font-weight:bold; }
+
+  .nav-row:last-child { background-color:#263238; border-top:1px solid #66BB6A; }
+  .nav-row:last-child a {
+    padding:6px 12px;
+    border-radius:4px;
+    color:#81C784;
+    border:1px solid #81C784;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  .nav-row:last-child a:hover, .nav-row:last-child a.active { background-color:#43A047; color:#FFFFFF; font-weight:bold; }
+
+  /* Main */
+  main { padding:20px 5%; text-align:center; }
+  main h2 { color:#66BB6A; margin-bottom:20px; }
+  main p { max-width:700px; margin:10px auto 20px auto; line-height:1.6; }
+  main img { border-radius:12px; margin:20px 0; max-width:50%; height:auto; border:1px solid #37474F; }
+
+  hr { border:none; height:1px; background-color:#B0BEC5; margin:30px 0; }
+
+  /* Footer */
+  footer {
+    background-color:#43A047;
+    padding:15px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    font-size:0.8rem;
+  }
+  footer a { margin:0 5px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-title">
+    <a href="index.html"><img src="imageslogo.jpg" alt="ePool Logo"></a>
+    <div>
+      <div class="title">ePool - Онлайн Биллиард Клуб</div>
+      <div class="subtitle">Тав тух, чанар, ухаалаг үйлчилгээ (09:00 - 02:00)</div>
+    </div>
+  </div>
+  <div class="contact">
+    Утас: <b>+976 9999-8888</b><br>
+    Имэйл: <a href="mailto:info@epool.mn">info@epool.mn</a>
+  </div>
+</header>
+
+<!-- Navigation 2 давхар -->
+<nav>
+  <div class="nav-row">
+    <a href="index.html">НҮҮР</a>
+    <a href="about.html">ТУХАЙ</a>
+    <a href="booking.html"class="active"><b>ЗАХИАЛГА</b></a>
+    <a href="news.html">МЭДЭЭ</a>
+    <a href="service.html">ҮЙЛЧИЛГЭЭ</a>
+    <a href="contact.html">ХОЛБОО БАРИХ</a>
+  </div>
+  <div class="nav-row">
+    <a href="normal-room.html" class="active"><b>Энгийн өрөө</b></a>
+    <a href="vip-room.html">VIP өрөө</a>
+    <a href="table-types.html">Ширээний төрөл</a>
+    <a href="pricing.html">Үнэ</a>
+  </div>
+</nav>
+
+<hr>
+
+<main>
+  <h2>Энгийн өрөө</h2>
+  <p>Энгийн өрөө нь найзуудтайгаа тайван тоглох тохилог орчин юм.</p>
+
+  <a href="booking.html?type=normal">
+      <img src="imagesnormal-room.jpg" alt="Энгийн өрөө">
+  </a>
+</main>
+
+<hr>
+
+<footer>
+  <div>
+    © 2025 ePool Онлайн Биллиард Клуб. Бүх эрх хуулиар хамгаалагдсан.<br>
+    Хаяг: СБД, 5-р хороо, Танай Хаус 101 тоот.
+  </div>
+  <div>
+    <a href="https://facebook.com/epool" target="_blank">Facebook</a> |
+    <a href="https://instagram.com/epool" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>ePool - Мэдээ</title>
+<style>
+/* Basic Reset */
+body { margin:0; font-family: Arial, sans-serif; background-color:#1B2327; color:#ECEFF1; }
+a { color:#ECEFF1; text-decoration:none; cursor:pointer; }
+a:hover { color:#81C784; }
+
+/* Header */
+header { background-color:#43A047; padding:18px 5%; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+header .logo-title { display:flex; align-items:center; }
+header img { width:70px; height:70px; margin-right:10px; }
+header .title { font-size:2rem; font-weight:bold; color:#FFFFFF; }
+header .subtitle { font-size:0.9rem; color:#B0BEC5; }
+header .contact { text-align:right; font-size:0.9rem; }
+
+/* Navigation */
+nav { background-color:#2e4e44; }
+.nav-row { display:flex; justify-content:space-around; padding:12px 0; flex-wrap:wrap; }
+.nav-row a { padding:8px 12px; border-radius:4px; transition:0.3s; }
+.nav-row a:hover { background:#388E3C; color:#FFF; }
+.nav-row a.active { background:#43A047; color:#FFF; font-weight:bold; }
+
+/* SUB Navigation (VIP/Normal/Үнэ / Table Type) */
+.nav-row.sub-nav {
+  background-color:#263238;
+  border-top:1px solid #66BB6A;
+}
+.nav-row.sub-nav a {
+  padding:6px 12px;
+  border-radius:4px;
+  color:#81C784;
+  border:1px solid #81C784;
+  transition: background-color 0.3s, color 0.3s;
+}
+.nav-row.sub-nav a:hover,
+.nav-row.sub-nav a.active {
+  background-color:#43A047;
+  color:#FFFFFF;
+  font-weight:bold;
+}
+
+/* Main */
+main { padding:20px 5%; }
+.news-item { 
+  background:#263238; 
+  border-radius:12px; 
+  padding:20px; 
+  margin:20px auto; 
+  max-width:800px; 
+  box-shadow:0 4px 8px rgba(0,0,0,0.3); 
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.news-item:hover { transform: translateY(-5px); box-shadow:0 8px 16px rgba(0,0,0,0.5); }
+.news-item h3 { color:#66BB6A; margin-top:0; }
+.news-item img { width:60%; border-radius:10px; margin:10px auto 0; display:block; border:2px solid #66BB6A; transition: transform 0.2s; }
+.news-item img:hover { transform: scale(1.03); }
+#page2 .news-item img, #page3 .news-item img { width:40%; }
+.news-item p { margin:10px 0; line-height:1.6; color:#ECEFF1; }
+
+/* Pagination */
+.pagination { text-align:center; margin-top:30px; }
+.pagination a { display:inline-block; padding:8px 14px; margin:0 4px; background:#2E7D32; border-radius:6px; color:#ECEFF1; }
+.pagination a:hover { background:#66BB6A; }
+.pagination .active { background:#66BB6A; color:#FFF; }
+
+/* Footer */
+footer { background-color:#43A047; padding:15px 5%; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; font-size:0.8rem; }
+footer a { margin:0 5px; color:#ECEFF1; }
+footer a:hover { color:#81C784; }
+
+/* HR */
+hr { border:none; height:1px; background-color:#B0BEC5; margin:30px 0; }
+
+/* Page visibility */
+.page { display:none; }
+.page.active { display:block; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-title">
+    <a href="index.html"><img src="imageslogo.jpg" alt="ePool Logo"></a>
+    <div>
+      <div class="title">ePool - Онлайн Биллиард Клуб</div>
+      <div class="subtitle">Тав тух, чанар, ухаалаг үйлчилгээ (09:00 - 02:00)</div>
+    </div>
+  </div>
+  <div class="contact">
+    Утас: <b>+976 9999-8888</b><br>
+    Имэйл: <a href="mailto:info@epool.mn">info@epool.mn</a>
+  </div>
+</header>
+
+<!-- 2 давхар Navigation -->
+<nav>
+  <div class="nav-row">
+    <a href="index.html">НҮҮР</a>
+    <a href="about.html">ТУХАЙ</a>
+    <a href="booking.html">ЗАХИАЛГА</a>
+    <a class="active">МЭДЭЭ</a>
+    <a href="service.html">ҮЙЛЧИЛГЭЭ</a>
+    <a href="contact.html">ХОЛБОО БАРИХ</a>
+  </div>
+
+  <!-- Дэд цэс -->
+  <div class="nav-row sub-nav">
+    <a href="upcoming.html">Удахгүй болох үйл явдал</a>
+    <a href="tournaments.html" >Тэмцээн</a>
+    <a href="results.html">Сүүлийн тэмцээний үр дүн</a>
+  </div>
+</nav>
+
+<hr>
+
+<main>
+  <!-- Page 1 -->
+  <div class="page active" id="page1">
+    <div class="news-item">
+      <a href="news1.html">
+        <h3>Монголд болсон сүүлийн тэмцээн</h3>
+        <p>2025 оны 10-р сарын 25-нд Улаанбаатар хотод <b>Монголын биллиардын аварга шалгаруулах тэмцээн</b> амжилттай зохион байгуулагдлаа.</p>
+        <img src="imagesmedee1.jpg" alt="Монголын биллиард тэмцээн">
+      </a>
+    </div>
+
+    <div class="news-item" style="background:#2E3A40;">
+      <a href="news2.html">
+        <h3>Дэлхийн биллиардын шинэ мэдээ</h3>
+        <img src="imagesmedee2.jpg" alt="Дэлхийн биллиард тэмцээн">
+      </a>
+    </div>
+
+    <div class="news-item" style="background:#37474F;">
+      <a href="news3.html">
+        <h3>Шилдэг тоглогчдыг танилцуулж байна</h3>
+      </a>
+    </div>
+  </div>
+
+  <!-- Page 2 -->
+  <div class="page" id="page2">
+    <div class="news-item">
+      <a href="news4.html">
+        <h3>Клубын дотоод тэмцээний үр дүн</h3>
+        <img src="imagesmedee41.jpg" alt="Клубын тэмцээн">
+        <img src="imagesmedee4.jpg" alt="Клубын тэмцээн">
+      </a>
+    </div>
+
+    <div class="news-item" style="background:#37474F;">
+      <a href="news5.html">
+        <h3>Шинэ гишүүдийг танилцуулж байна</h3>
+        <img src="imagesmedee5.jpg" alt="Шинэ гишүүд">
+      </a>
+    </div>
+  </div>
+
+  <!-- Page 3 -->
+  <div class="page" id="page3">
+    <div class="news-item">
+      <a href="news6.html">
+        <h3>Сарын шилдэг тоглогчид</h3>
+        <img src="imagesmedee6.jpg" alt="Шилдэг тоглогчид">
+      </a>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <a onclick="showPage(1)" class="active" id="link1">1</a>
+    <a onclick="showPage(2)" id="link2">2</a>
+    <a onclick="showPage(3)" id="link3">3</a>
+  </div>
+</main>
+
+<hr>
+
+<footer>
+  <div>© 2025 ePool Онлайн Биллиард Клуб.</div>
+  <div>
+    <a href="https://facebook.com/epool" target="_blank">Facebook</a> |
+    <a href="https://instagram.com/epool" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+<script>
+function showPage(num){
+  for(let i=1;i<=3;i++){
+    document.getElementById('page'+i).classList.remove('active');
+    document.getElementById('link'+i).classList.remove('active');
+  }
+  document.getElementById('page'+num).classList.add('active');
+  document.getElementById('link'+num).classList.add('active');
+}
+</script>
+
+</body>
+</html>

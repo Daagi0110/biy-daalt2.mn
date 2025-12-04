@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>ePool - Онлайн Биллиард Клуб</title>
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background-color:#1B2327;
+  color:#ECEFF1;
+  text-align:center;
+}
+a { color:#ECEFF1; text-decoration:none; }
+a:hover { color:#81C784; }
+
+/* Header */
+header {
+  background-color:#43A047;
+  padding:18px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+header .logo-title { display:flex; align-items:center; }
+header img { width:70px; height:70px; margin-right:10px; }
+header .title { font-size:2rem; font-weight:bold; color:#FFFFFF; }
+header .subtitle { font-size:0.9rem; color:#B0BEC5; }
+header .contact { text-align:right; font-size:0.9rem; }
+
+/* Navigation 2 давхар */
+nav { background-color:#2e4e44; }
+.nav-row {
+  display:flex;
+  justify-content:space-around;
+  flex-wrap:wrap;
+  padding:8px 0;
+}
+.nav-row a { padding:8px 14px; border-radius:4px; transition: background-color 0.3s, color 0.3s; }
+.nav-row a:hover { background-color:#388E3C; color:#FFFFFF; }
+.nav-row a.active { background-color:#43A047; color:#FFFFFF; font-weight:bold; }
+
+/* Sub-navigation */
+.nav-row.sub-nav { background-color:#263238; border-top:1px solid #66BB6A; }
+.nav-row.sub-nav a { padding:6px 12px; border-radius:4px; color:#81C784; border:1px solid #81C784; transition: background-color 0.3s, color 0.3s; }
+.nav-row.sub-nav a:hover, .nav-row.sub-nav a.active { background-color:#43A047; color:#FFFFFF; font-weight:bold; }
+
+/* Main content */
+main { padding:20px 5%; }
+main h2 { color:#66BB6A; margin-bottom:20px; }
+
+/* Table card style */
+table {
+  width:100%;
+  max-width:800px;
+  border-collapse:collapse;
+  border-radius:10px;
+  overflow:hidden;
+  margin:0 auto 20px auto;
+  box-shadow:0 4px 8px rgba(0,0,0,0.4);
+  background-color:#263238;
+  transition: transform 0.2s;
+}
+table:hover { transform: translateY(-3px); }
+th, td {
+  padding:12px;
+  border:1px solid #37474F;
+  text-align:center;
+}
+th { background-color:#2e4e44; }
+td[colspan] { text-align:center; font-weight:bold; }
+
+/* Table-type cards */
+.table-type {
+  background:#263238;
+  border-radius:10px;
+  padding:12px;
+  box-shadow:0 2px 4px rgba(0,0,0,0.3);
+  margin:12px auto;
+  max-width:700px;
+  text-align:left;
+  transition: transform 0.2s;
+}
+.table-type:hover { transform: translateY(-3px); }
+.table-type h3 { color:#66BB6A; margin-top:0; }
+.table-type a { color:#81C784; text-decoration:none; }
+.table-type img { width:100%; border-radius:6px; margin-top:6px; transition: transform 0.2s; }
+.table-type img:hover { transform: scale(1.02); }
+.table-type p { color:#ECEFF1; margin-top:6px; }
+
+/* Footer */
+footer {
+  background-color:#43A047;
+  padding:15px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  font-size:0.8rem;
+}
+footer a { margin:0 5px; }
+
+hr { border:none; height:1px; background-color:#B0BEC5; margin:30px 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-title">
+    <a href="index.html"><img src="imageslogo.jpg" alt="ePool Logo"></a>
+    <div>
+      <div class="title">ePool - Онлайн Биллиард Клуб</div>
+      <div class="subtitle">Тав тух, чанар, ухаалаг үйлчилгээ (09:00 - 02:00)</div>
+    </div>
+  </div>
+  <div class="contact">
+    Утас: <b>+976 9999-8888</b><br>
+    Имэйл: <a href="mailto:info@epool.mn">info@epool.mn</a>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-row">
+    <a href="index.html">НҮҮР</a>
+    <a href="about.html">ТУХАЙ</a>
+    <a href="booking.html"class="active"><b>ЗАХИАЛГА</b></a>
+    <a href="news.html">МЭДЭЭ</a>
+    <a href="service.html">ҮЙЛЧИЛГЭЭ</a>
+    <a href="contact.html">ХОЛБОО БАРИХ</a>
+  </div>
+  <div class="nav-row sub-nav">
+    <a href="normal-room.html">Энгийн өрөө</a>
+    <a href="vip-room.html">VIP өрөө</a>
+    <a href="table-types.html" class="active">Ширээний төрөл</a>
+    <a href="pricing.html">Үнэ</a>
+  </div>
+</nav>
+
+<hr>
+
+<main>
+  <h2>Манай Биллиардын Ширээний Төрлүүд</h2>
+  <p>Төрөл бүрийн хэмжээ, чанартай ширээнүүдийг танилцуулж байна. Аль ширээг захиалах гэж байгаагаа сонгоод дарна уу 👇</p>
+
+  <!-- Table types -->
+  <div class="table-type">
+    <h3><a href="booking.html?type=standard">1. Стандарт ширээ (8 хөлтэй)</a></h3>
+    <a href="booking.html?type=standard">
+      <img src="https://www.brunswickbilliards.com/cdn/shop/files/batch1-winfield-8-foot-pool-table__espresso_2_1946x.jpg?v=1712939397" alt="8-хөлтэй Пүүл ширээ">
+    </a>
+    <p><b>Үндсэн загвар:</b> AVS брэндийн, 2.4 м урттай, нийт 4 ширээ.<br>
+       <b>Тайлбар:</b> Энгийн өрөөнд байрладаг. Найз нөхөд, гэр бүлээрээ тоглоход тохиромжтой хурдан, тохь тухтай ширээ.</p>
+  </div>
+
+  <div class="table-type">
+    <h3><a href="booking.html?type=pro">2. Мэргэжлийн тэмцээний ширээ (9 хөлтэй)</a></h3>
+    <a href="booking.html?type=pro">
+      <img src="https://www.brunswickbilliards.com/cdn/shop/files/batch1-black-wolf-pro-9-foot-pool-table__gully-system_6_1946x.jpg?v=1718286679" alt="9-хөлтэй мэргэжлийн ширээ">
+    </a>
+    <p><b>Онцлог:</b> Diamond Pro-Am загвар, 2.7 м урттай.<br>
+       <b>Тайлбар:</b> Зөвхөн VIP өрөөнд байрлана. Дээд зэргийн тоног төхөөрөмжтэй, тэмцээний стандартад нийцсэн.</p>
+  </div>
+
+  <div class="table-type">
+    <h3><a href="booking.html?type=russian">3. Орос Пирамид (12 хөлтэй)</a></h3>
+    <a href="booking.html?type=russian">
+      <img src="https://www.biliardi.com/wp-content/uploads/2019/03/robusto02.jpg" alt="Орос Пирамид ширээ">
+    </a>
+    <p><b>Хэмжээ:</b> 3.6 м урттай.<br>
+       <b>Тайлбар:</b> Орос биллиард сонирхогчдод зориулсан. Хүнд бөмбөг, жижиг нүхтэй, ур чадвар шаардсан тоглоомын ширээ.</p>
+  </div>
+
+  <hr>
+
+  <!-- Pricing table -->
+  <h2>Үнэ тариф</h2>
+  <table>
+    <tr>
+      <th>Өрөөний төрөл</th>
+      <th>1 цаг</th>
+      <th>2 цаг</th>
+      <th>4 цаг</th>
+    </tr>
+    <tr>
+      <td>Энгийн өрөө</td>
+      <td>20,000₮</td>
+      <td>35,000₮</td>
+      <td>60,000₮</td>
+    </tr>
+    <tr>
+      <td>VIP өрөө</td>
+      <td>40,000₮</td>
+      <td>70,000₮</td>
+      <td>120,000₮</td>
+    </tr>
+    <tr>
+      <td colspan="4">Хөнгөлөлт: 3 цаг тоглоод 1 цаг үнэгүй!</td>
+    </tr>
+  </table>
+
+  <p>Та манай ширээний төрөл, үнийн мэдээлэлтэй танилцаад, 
+    <a href="booking.html">Онлайн Захиалга</a> өгөх боломжтой.
+  </p>
+
+  <hr>
+
+  <!-- Snacks table -->
+  <h2>Ундаа, Хөнгөн зууш</h2>
+  <table>
+    <tr>
+      <th>Бүтээгдэхүүн</th>
+      <th>Үнэ</th>
+      <th>Тайлбар</th>
+    </tr>
+    <tr><td>Эспрессо кофе</td><td>4,000₮</td><td>Бат бөх амттай халуун кофе</td></tr>
+    <tr><td>Латте кофе</td><td>5,000₮</td><td>Сүү нэмсэн зөөлөн амт</td></tr>
+    <tr><td>Капучино</td><td>5,000₮</td><td>Фоомтой кофе</td></tr>
+    <tr><td>Американо</td><td>4,500₮</td><td>Хөнгөн, гашуун амттай сонгодог кофе</td></tr>
+    <tr><td>Мокка кофе</td><td>5,500₮</td><td>Кофе, шоколад, сүүний гайхалтай хольц</td></tr>
+    <tr><td>Жимсний шэйк</td><td>6,000₮</td><td>Жимсний төрөл бүрийн амт</td></tr>
+    <tr><td>Шоколад шэйк</td><td>6,000₮</td><td>Амттай шоколадны шэйк</td></tr>
+    <tr><td>Тропик жүүс</td><td>5,500₮</td><td>Манго, хан боргоцой, жүржийн холимог амт</td></tr>
+    <tr><td>Содатай лимонад</td><td>4,000₮</td><td>Сэрүүн, гашуун амттай ундаа</td></tr>
+    <tr><td>Снэк самар</td><td>3,000₮</td><td>Сонгон авч идэх боломжтой</td></tr>
+    <tr><td>Жижиг амттан</td><td>4,000₮</td><td>Кекс, печень зэрэг амттан</td></tr>
+    <tr><td>Сэндвич</td><td>8,000₮</td><td>Шинэхэн, амттай сэндвич</td></tr>
+    <tr><td>Салат</td><td>7,000₮</td><td>Шинэхэн хүнсний ногоотой</td></tr>
+    <tr><td>Чипс (Байгалийн амттай)</td><td>3,500₮</td><td>Шинэхэн, тосгүй хөнгөн амттан</td></tr>
+    <tr><td>Хот-дог</td><td>6,500₮</td><td>Хиам, ногоо, соусаар баялаг хөнгөн хоол</td></tr>
+    <tr><td>Тахианы бургер</td><td>9,000₮</td><td>Шарсан тахианы мах, сэндвич талх, ногоотой</td></tr>
+    <tr><td>Бяслагтай төмсний хачир</td><td>6,000₮</td><td>Шарсан төмсөнд хайлсан бяслаг нэмсэн</td></tr>
+    <tr><td>Тахианы жигнэмэг (wings)</td><td>10,000₮</td><td>Шарсан тахианы далавч, халуун соустай</td></tr>
+  </table>
+
+</main>
+
+<hr>
+
+<footer>
+  <div>
+    © 2025 ePool Онлайн Биллиард Клуб. Бүх эрх хуулиар хамгаалагдсан.<br>
+    Хаяг: СБД, 5-р хороо, Танай Хаус 101 тоот.
+  </div>
+  <div>
+    <a href="https://facebook.com/epool" target="_blank">Facebook</a> |
+    <a href="https://instagram.com/epool" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+</body>
+</html>

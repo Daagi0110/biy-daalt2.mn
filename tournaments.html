@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>ePool - Онлайн Биллиард Клуб | Тэмцээн</title>
+<style>
+  body { margin:0; font-family: Arial, sans-serif; background-color: #1B2327; color:#ECEFF1; }
+  a { color:#ECEFF1; text-decoration:none; }
+  a:hover { color:#81C784; }
+
+  header { background-color: #11d73f; padding:18px 5%; display:flex; justify-content:space-between; align-items:center; }
+  header .logo-title { display:flex; align-items:center; }
+  header img { width:70px; height:70px; margin-right:10px; }
+  header .title { font-size:2rem; font-weight:bold; color:#FFFFFF; }
+  header .subtitle { font-size:0.9rem; color:#B0BEC5; }
+  header .contact { text-align:right; font-size:0.9rem; }
+
+  nav { background-color: #2e4e44; }
+  nav .nav-row:first-child { display: flex; justify-content: space-around; padding: 8px 0; }
+  nav .nav-row:first-child a { padding: 8px 14px; border-radius: 4px; color: #ECEFF1; text-decoration: none; font-weight: normal; transition: background-color 0.3s, color 0.3s; }
+  nav .nav-row:first-child a:hover { background-color: #cb1717; color: #FFFFFF; }
+  nav .nav-row:first-child a.active { background-color: #43A047; color: #FFFFFF; font-weight: bold; }
+  nav .nav-row:last-child { display: flex; justify-content: space-around; padding: 6px 0; background-color: #263238; border-top: 1px solid #66BB6A; }
+  nav .nav-row:last-child a { padding: 6px 12px; border-radius: 4px; color: #81C784; text-decoration: none; border: 1px solid #81C784; transition: background-color 0.3s, color 0.3s; }
+  nav .nav-row:last-child a:hover { background-color: #de3b1b; color: #FFFFFF; }
+  nav .nav-row:last-child a.active { background-color: #43A047; color: #FFFFFF; font-weight: bold; }
+
+  main { padding:20px 5%; }
+  main h2 { color:#66BB6A; margin-bottom:20px; text-align:center; }
+
+  .event-card { background:#263238; border-radius:12px; padding:15px; margin:15px auto; max-width:900px; text-align:left; box-shadow:0 2px 4px rgba(0,0,0,0.3); }
+  .event-card:nth-child(even) { background:#2e4e44; }
+  .event-card h3 { color:#66BB6A; margin-top:0; }
+  .event-card p { margin:6px 0; }
+
+  .event-img { width:100%; max-height:300px; object-fit:cover; border-radius:10px; margin-bottom:12px; }
+
+  .pagination { text-align:center; margin-top:30px; }
+  .pagination a { margin:0 8px; padding:6px 12px; background:#2e4e44; border-radius:5px; color:#ECEFF1; text-decoration:none; }
+  .pagination a.active { background:#66BB6A; font-weight:bold; }
+
+  footer { background-color:#43A047; padding:15px 5%; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; font-size:0.8rem; }
+  footer a { margin:0 5px; }
+  hr { border:none; height:1px; background-color:#B0BEC5; margin:30px 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-title">
+    <a href="index.html"><img src="imageslogo.jpg" alt="ePool Logo"></a>
+    <div>
+      <div class="title">ePool - Онлайн Биллиард Клуб</div>
+      <div class="subtitle">Тав тух, чанар, ухаалаг үйлчилгээ (09:00 - 02:00)</div>
+    </div>
+  </div>
+  <div class="contact">
+    Утас: <b>+976 9999-8888</b><br>
+    Имэйл: <a href="mailto:info@epool.mn">info@epool.mn</a>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-row">
+    <a href="index.html">НҮҮР</a>
+    <a href="about.html">ТУХАЙ</a>
+    <a href="booking.html">ЗАХИАЛГА</a>
+    <a href="news.html" class="active"><b>МЭДЭЭ</b></a>
+    <a href="service.html">ҮЙЛЧИЛГЭЭ</a>
+    <a href="contact.html">ХОЛБОО БАРИХ</a>
+  </div>
+  <div class="nav-row">
+    <a href="upcoming.html">Удахгүй болох үйл явдал</a>
+    <a href="tournaments.html" class="active"><b>Тэмцээн</b></a>
+    <a href="results.html">Сүүлийн тэмцээний үр дүн</a>
+  </div>
+</nav>
+
+<hr>
+
+<main>
+<h2>Тэмцээнүүд</h2> 
+
+<div id="events-container"></div>
+<div class="pagination" id="pagination"></div>
+</main>
+
+<hr>
+
+<footer>
+  <div>
+    © 2025 ePool Онлайн Биллиард Клуб. Бүх эрх хуулиар хамгаалагдсан.<br>
+    Хаяг: СБД, 5-р хороо, Танай Хаус 101 тоот.
+  </div>
+  <div>
+    <a href="https://facebook.com/epool" target="_blank">Facebook</a> |
+    <a href="https://instagram.com/epool" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+<script>
+// Таны өгсөн мэдээллээр eventsList
+const eventsList = [
+  { title:"2025-11-10 — Намрын аварга шалгаруулах тэмцээн", time:"13:00 - 18:00", location:"ePool Клуб, үндсэн өрөө", goal:"Монголын биллиардын сонирхогчдын дунд аварга шалгаруулах, шинэ тоглогчдыг нээх", desc:"Pool болон Snooker төрөлд оролцох боломжтой. Шилдэг тоглогчид шагналтай.", img:"zarlal1.jpg" },
+  { title:"2025-11-20 — VIP Cup Invitational", time:"15:00 - 20:00", location:"ePool Клуб, VIP өрөө", goal:"VIP тоглогчдын дунд тэмцээн зохион байгуулах, туршлагатай тоглогчдыг урамшуулах", desc:"Урьдчилан сонгогдсон тоглогчид оролцох бөгөөд шагнал, медаль олгоно.", img:"zarlal11.jpg" },
+  { title:"2025-12-05 — Гишүүнчлэлийн өдөр", time:"10:00 - 22:00", location:"ePool Клуб", goal:"Гишүүддээ зориулсан өдөрлөг, тэмцээн, уралдаан", desc:"Гишүүдэд Pool болон Snooker тэмцээн, уралдаан, клубын шинэ мэдээний танилцуулга орно. Бэлэг, шагналтай.", img:"zarlal10.jpg" },
+  { title:"2025-12-15 — Өвлийн цом", time:"12:00 - 19:00", location:"ePool Клуб", goal:"Өвлийн улирлын аваргыг шалгаруулах", desc:"Pool болон Snooker төрөлд оролцох боломжтой. Шилдэг тоглогчид медаль, цом авна.", img:"zarlal8.jpg" },
+  { title:"2025-12-20 — Хүүхдийн тэмцээн", time:"09:00 - 15:00", location:"ePool Клуб", goal:"7-17 насны хүүхдүүдэд зориулсан тэмцээн", desc:"Сонирхогч хүүхдүүдэд зөвлөгөө, шагнал болон бэлэг өгнө.", img:"zarlal9.jpg" },
+  { title:"2025-12-25 — Зул сарын тэмцээн", time:"14:00 - 20:00", location:"ePool Клуб", goal:"Зул сарын баярт зориулсан тэмцээн", desc:"Тоглогчид бэлэгтэй тэмцээнд оролцоно.", img:"tem6.jpg" },
+  { title:"2026-01-05 — Шинэ жилийн VIP тэмцээн", time:"16:00 - 21:00", location:"ePool Клуб, VIP өрөө", goal:"VIP тоглогчдын шинэ жилийн тэмцээн", desc:"Урьдчилан сонгогдсон тоглогчид оролцох бөгөөд шагнал, медаль өгнө.", img:"zarlal12.jpg" },
+  { title:"2026-01-10 — Үндэсний аварга шалгаруулах тэмцээн", time:"12:00 - 18:00", location:"ePool Клуб", goal:"Үндэсний аварга шалгаруулах", desc:"Шилдэг тоглогчид медаль, цом авах боломжтой.", img:"zarlal7.jpg" },
+  { title:"2026-01-20 — Сонирхогчдын тэмцээн", time:"10:00 - 17:00", location:"ePool Клуб", goal:"Сонирхогчдын дунд тэмцээн", desc:"Шинэ тоглогчдод зөвлөгөө, медаль, шагнал олгоно.", img:"zarlal6.jpg" },
+  { title:"2026-01-25 — Гишүүдийн өдөрлөг", time:"09:00 - 21:00", location:"ePool Клуб", goal:"Гишүүдэд зориулсан өдөрлөг", desc:"Тэмцээн, уралдаан, бэлэг шагналтай.", img:"zarlal5.jpg" },
+  { title:"2026-02-05 — Өвлийн аварга шалгаруулах тэмцээн", time:"11:00 - 18:00", location:"ePool Клуб", goal:"Өвлийн улирлын аварга шалгаруулах", desc:"Шилдэг тоглогчид медаль, цом авах боломжтой.", img:"zarlal4.jpg" },
+  { title:"2026-02-10 — VIP Cup Winter", time:"15:00 - 20:00", location:"ePool Клуб, VIP өрөө", goal:"VIP тоглогчдын өвлийн тэмцээн", desc:"Урьдчилсан бүртгэлтэй тоглогчид оролцоно.", img:"zarlal3.jpg" }
+];
+
+const eventsPerPage = 3;
+const urlParams = new URLSearchParams(window.location.search);
+let currentPage = parseInt(urlParams.get("page")) || 1;
+
+function displayEvents() {
+  const container = document.getElementById("events-container");
+  container.innerHTML = "";
+  const start = (currentPage - 1) * eventsPerPage;
+  const end = start + eventsPerPage;
+  const pageEvents = eventsList.slice(start, end);
+
+  pageEvents.forEach(event => {
+    const div = document.createElement("div");
+    div.className = "event-card";
+    div.innerHTML = `
+      <img class="event-img" src="${event.img}" alt="${event.title}">
+      <h3>${event.title}</h3>
+      <p><b>Цаг:</b> ${event.time}</p>
+      <p><b>Байршил:</b> ${event.location}</p>
+      <p><b>Зорилго:</b> ${event.goal}</p>
+      <p><b>Тайлбар:</b> ${event.desc}</p>
+    `;
+    container.appendChild(div);
+  });
+}
+
+function setupPagination() {
+  const pagination = document.getElementById("pagination");
+  const pageCount = Math.ceil(eventsList.length / eventsPerPage);
+  pagination.innerHTML = "";
+
+  for (let i = 1; i <= pageCount; i++) {
+    const a = document.createElement("a");
+    a.href = `tournaments.html?page=${i}`;
+    a.textContent = i;
+    if (i === currentPage) a.classList.add("active");
+    pagination.appendChild(a);
+  }
+}
+
+displayEvents();
+setupPagination();
+</script>
+
+</body>
+</html>

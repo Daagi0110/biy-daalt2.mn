@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>ePool - Шинэ гишүүдийг танилцуулж байна</title>
+<style>
+/* RESET */
+body { margin:0; font-family: Arial, sans-serif; background-color:#1B2327; color:#ECEFF1; }
+a { color:#ECEFF1; text-decoration:none; cursor:pointer; }
+a:hover { color:#81C784; }
+
+/* HEADER */
+header {
+  background-color:#43A047;
+  padding:18px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+header .logo-title { display:flex; align-items:center; }
+header img { width:70px; height:70px; margin-right:10px; }
+header .title { font-size:2rem; font-weight:bold; color:#FFFFFF; }
+header .subtitle { font-size:0.9rem; color:#B0BEC5; }
+header .contact { text-align:right; font-size:0.9rem; }
+
+/* NAVIGATION */
+nav { background-color:#2e4e44; }
+.nav-row {
+  display:flex;
+  justify-content:space-around;
+  padding:12px 0;
+  flex-wrap:wrap;
+}
+.nav-row a {
+  padding:8px 12px;
+  border-radius:4px;
+  transition:0.3s;
+}
+.nav-row a:hover { background:#388E3C; color:#FFF; }
+.nav-row a.active { background:#43A047; color:#FFF; font-weight:bold; }
+
+/* SUB NAVIGATION */
+.nav-row.sub-nav {
+  background-color:#263238;
+  border-top:1px solid #66BB6A;
+}
+.nav-row.sub-nav a {
+  padding:6px 12px;
+  border-radius:4px;
+  color:#81C784;
+  border:1px solid #81C784;
+  transition:0.3s;
+}
+.nav-row.sub-nav a:hover,
+.nav-row.sub-nav a.active {
+  background-color:#43A047;
+  color:#FFFFFF;
+  font-weight:bold;
+}
+
+/* CONTENT */
+main { padding:20px 5%; max-width:900px; margin:auto; }
+.news-item {
+  background:#263238;
+  border-radius:12px;
+  padding:20px;
+  margin:20px auto;
+  box-shadow:0 4px 8px rgba(0,0,0,0.3);
+  text-align:center;
+}
+.news-item h3 { color:#66BB6A; margin-top:0; font-size:1.8rem; }
+.news-item p { margin:12px 0; color:#ECEFF1; line-height:1.7; font-size:1rem; }
+.news-item img {
+  width:50%;
+  margin:15px auto;
+  display:block;
+  border-radius:10px;
+  border:2px solid #66BB6A;
+  transition:0.2s;
+}
+.news-item img:hover { transform:scale(1.03); }
+
+/* FOOTER */
+footer {
+  background-color:#43A047;
+  padding:15px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  font-size:0.9rem;
+}
+footer a { margin:0 5px; color:#ECEFF1; }
+footer a:hover { color:#81C784; }
+
+/* HR */
+hr { border:none; height:1px; background-color:#B0BEC5; margin:30px 0; }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo-title">
+    <a href="index.html"><img src="imageslogo.jpg" alt="ePool Logo"></a>
+    <div>
+      <div class="title">ePool - Онлайн Биллиард Клуб</div>
+      <div class="subtitle">Тав тух, чанар, ухаалаг үйлчилгээ (09:00 - 02:00)</div>
+    </div>
+  </div>
+  <div class="contact">
+    Утас: <b>+976 9999-8888</b><br>
+    Имэйл: <a href="mailto:info@epool.mn">info@epool.mn</a>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="nav-row">
+    <a href="index.html">НҮҮР</a>
+    <a href="about.html">ТУХАЙ</a>
+    <a href="booking.html">ЗАХИАЛГА</a>
+    <a href="news.html" class="active">МЭДЭЭ</a>
+    <a href="service.html">ҮЙЛЧИЛГЭЭ</a>
+    <a href="contact.html">ХОЛБОО БАРИХ</a>
+  </div>
+</nav>
+
+<hr>
+
+<!-- MAIN CONTENT -->
+<main>
+  <div class="news-item">
+    <h3>Шинэ гишүүдийг танилцуулж байна</h3>
+    <p>
+      2025 оны 11-р сард клубд нэгдсэн 10 шинэ гишүүнийг танилцуулж байна.
+      Тэд анхан шатнаас мэргэжлийн түвшний тоглогч хүртэл багтсан бөгөөд сургалтын төвд идэвхтэй суралцаж байна.
+    </p>
+    <img src="imagesmedee5.jpg" alt="Шинэ гишүүд">
+  </div>
+   <center><a href="news.html" style="color: #66BB6A ;"><b>Буцах</b></a></center>
+</main>
+
+<hr>
+
+<!-- FOOTER -->
+<footer>
+  <div>© 2025 ePool Онлайн Биллиард Клуб.</div>
+  <div>
+    <a href="https://facebook.com/epool" target="_blank">Facebook</a> |
+    <a href="https://instagram.com/epool" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+</body>
+</html>
